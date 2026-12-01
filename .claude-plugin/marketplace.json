@@ -1,0 +1,13 @@
+{
+  "name": "mi-marketplace",
+  "owner": {
+    "name": "Carolina Domínguez Cerdeña"
+  },
+  "plugins": [
+    {
+      "name": "mi-plugin",
+      "source": "./",
+      "description": "Plugin de prueba"
+    }
+  ]
+}
